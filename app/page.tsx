@@ -1,23 +1,29 @@
-// import { CTA } from "./comp/onents/CTA";
-// import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
+import { Services } from "./components/Services";
+import { Maintenance } from "./components/Maintenance";
+import { Projects } from "./components/Projects";
+import { Ensurance } from "./components/Ensurance";
+import { About } from "./components/About";
+import { Testimonial } from "./components/Testimonial";
+import { CTA } from "./components/CTA";
+import { Footer } from "./components/Footer";
+
 // import { Process } from "./components/Process";
-// import { Projects } from "./components/Projects";
-// import { Services } from "./components/Services";
-// import { Testimonial } from "./components/Testimonial";
 
 export default function Home() {
   return (
     <div className="bg-background-light dark:bg-background-dark text-white font-body overflow-x-hidden">
       <Header />
-      {/* <main>
+      <main>
         <Services />
+        <Maintenance />
         <Projects />
-        <Process />
+        <Ensurance />
+        <About />
         <Testimonial />
         <CTA />
       </main>
-      <Footer /> */}
+      <Footer />
     </div>
   );
 }
